@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"dev.rodrigovaz.appplication_core"},{"l":"dev.rodrigovaz.appplication_core.configuration"},{"l":"dev.rodrigovaz.appplication_core.controller"},{"l":"dev.rodrigovaz.appplication_core.domain"}];updateSearchResults();

@@ -12,11 +12,15 @@ import org.springframework.hateoas.server.mvc.WebMvcLinkBuilder;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
+/**
+ * Controller para chamada do cep
+ * @author Rodrigo Vaz
+ * @version 1.0
+ */
 @RestController
 @RequestMapping("/cep")
 public class CepRestController {
     private static final Logger log = LoggerFactory.getLogger(CepRestController.class);
-
     private final ViaCep viaCep;
 
     public CepRestController(ViaCep viaCep) {
