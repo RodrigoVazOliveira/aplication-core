@@ -1,0 +1,8 @@
+services:
+    app-core:
+      container_name: app-core
+      build: 
+        context: .
+        dockerfile: Containerfile
+      ports:
+        - "8080:8080"
